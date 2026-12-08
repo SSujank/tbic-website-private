@@ -20,13 +20,13 @@ $danger: #b42318;
 $warning: #f4c25f;
 $info: #1d5f8a;
 
-$body-bg: #ffffff;
+$body-bg: #f7faf9;
 $body-color: $tbic-ink;
 $secondary-color: $tbic-muted;
 $text-muted: $tbic-muted;
 $link-color: $tbic-teal;
 $link-hover-color: $tbic-navy;
-$border-color: #d5e6e4;
+$border-color: #d1e2df;
 $min-contrast-ratio: 4.5;
 $code-color: #8a1c4d; // darker than Bootstrap's pink, for 4.5:1 contrast
 
@@ -81,11 +81,13 @@ $focus-ring-color: rgba($tbic-teal-bright, 0.5);
   --tbic-gradient: linear-gradient(120deg, #283890 0%, #1d5a86 55%, #00756d 100%);
   --tbic-heading: #00675f;
   --tbic-night: #121c4d; /* footer */
-  --tbic-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05), 0 2px 8px -2px rgba(16, 24, 40, 0.08);
-  --tbic-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 16px 40px -16px rgba(16, 24, 40, 0.18);
-  --tbic-shadow-lg: 0 30px 60px -20px rgba(20, 40, 90, 0.35);
+  --tbic-page-bg: #f7faf9;
+  --tbic-surface: #ffffff;
+  --tbic-shadow-sm: 0 2px 8px rgba(24, 54, 60, 0.06);
+  --tbic-shadow: 0 8px 24px -12px rgba(24, 54, 60, 0.22);
+  --tbic-shadow-lg: 0 24px 48px -20px rgba(20, 40, 90, 0.32);
   --tbic-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --tbic-gradient-soft: linear-gradient(135deg, #eef6ff 0%, #e4f2f1 100%);
+  --tbic-gradient-soft: linear-gradient(135deg, #ffffff 0%, #e4f2f1 100%);
 
   /* Older names, kept so every file still works */
   --tbic-green: var(--tbic-teal);

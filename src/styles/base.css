@@ -89,6 +89,7 @@ a {
    Premium layer: typography, buttons, cards, motion
    ====================================================================== */
 body {
+  background-color: var(--tbic-page-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -158,8 +159,9 @@ h3,
 
 /* Cards: borderless with a soft shadow */
 .card {
+  background-color: var(--tbic-surface);
   box-shadow: var(--tbic-shadow-sm);
-  border: 1px solid rgba(16, 24, 40, 0.06);
+  border: 1px solid rgba(27, 73, 72, 0.1);
 }
 .card-hover {
   transition:
@@ -167,7 +169,7 @@ h3,
     box-shadow 0.3s var(--tbic-ease);
 }
 .card-hover:hover {
-  transform: translateY(-4px);
+  transform: translateY(-3px);
   box-shadow: var(--tbic-shadow);
 }
 .card-hover img {
@@ -175,6 +177,23 @@ h3,
 }
 .card-hover:hover img {
   transform: scale(1.04);
+}
+
+.form-control,
+.form-select {
+  border-color: #c5d8d5;
+  border-radius: 0.85rem;
+  background-color: #fff;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--tbic-teal);
+  box-shadow: 0 0 0 0.22rem rgba(37, 109, 102, 0.16);
+}
+.input-group-text {
+  border-color: #c5d8d5;
+  border-radius: 0.85rem;
+  background-color: #eff6f5;
 }
 
 /* Scroll reveal: content fades up as it scrolls into view (only after JS is ready) */

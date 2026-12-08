@@ -7,7 +7,7 @@
 
 /* ---------- Top bar ---------- */
 .site-topbar {
-  background: var(--tbic-night);
+  background: linear-gradient(110deg, var(--tbic-night), #1b3864 70%, #1d5a58);
   color: #fff;
   font-size: 0.875rem;
   padding: 0.3rem 0;
@@ -51,10 +51,10 @@
 
 /* ---------- Main header: frosted glass, sticky ---------- */
 .site-header {
-  background: rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: saturate(180%) blur(16px);
   -webkit-backdrop-filter: saturate(180%) blur(16px);
-  border-bottom: 1px solid rgba(16, 24, 40, 0.06);
+  border-bottom: 1px solid rgba(27, 73, 72, 0.1);
   transition: box-shadow 0.3s var(--tbic-ease);
 }
 .site-header.is-scrolled {
