@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/tbic-website-private/' : '/',
   plugins: [react()],
   // "@/" means the src folder, so imports never need ../../../
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },

@@ -17,6 +17,12 @@ Or in the terminal: `npm install` then `npm run dev`.
 
 Needs Node.js 20 or newer (https://nodejs.org).
 
+## Publish with GitHub Pages
+
+The `main` branch deploys automatically to [the live website](https://ssujank.github.io/tbic-website-private/)
+through GitHub Actions. The GitHub repository must be public to use Pages on the current plan.
+To enable deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+
 ## Demo accounts
 
 | Role | Email | Password |
