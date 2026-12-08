@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { contentService } from '@/features/content/contentService';
 import { useAsync } from '@/lib/useAsync';
+import { assetUrl } from '@/lib/assetUrl';
 import { formatDate } from '@/lib/format';
 import { ErrorAlert, Loading, useTitle } from '@/components/ui';
 import PageHero from '@/components/PageHero/PageHero';
@@ -26,7 +27,7 @@ export default function NewsPage() {
             <article className="card h-100 card-hover">
               {n.image && (
                 <div className="card-photo">
-                  <img src={n.image} alt="" loading="lazy" />
+                  <img src={assetUrl(n.image)} alt="" loading="lazy" />
                   <span className="photo-tag">{n.category}</span>
                 </div>
               )}

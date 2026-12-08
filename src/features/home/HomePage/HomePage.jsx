@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { eventsService } from '@/features/events/eventsService';
 import { contentService } from '@/features/content/contentService';
 import { useAsync } from '@/lib/useAsync';
+import { assetUrl } from '@/lib/assetUrl';
 import { formatDate, formatTimeRange } from '@/lib/format';
 import { useAuth } from '@/features/auth/AuthContext';
 import { Loading, useTitle } from '@/components/ui';
@@ -74,7 +75,7 @@ export default function HomePage() {
       <section className="home-hero">
         <div className="container">
           <div className="home-hero-panel">
-            <img className="home-hero-bg" src="/images/community-evening.jpg" alt="" />
+            <img className="home-hero-bg" src={assetUrl('/images/community-evening.jpg')} alt="" />
             <div className="home-hero-content">
               <span className="eyebrow eyebrow-dark">Registered charity · Since 2021</span>
               <h1 className="home-hero-title display-title">
@@ -102,7 +103,7 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="home-glass">
-                <img src="/images/award-7news.png" alt="" />
+                <img src={assetUrl('/images/award-7news.png')} alt="" />
                 <div>
                   <strong>7NEWS Awards</strong>
                   <span>2026 semi-finalist</span>
@@ -148,8 +149,8 @@ export default function HomePage() {
           <div className="row g-4 g-lg-5 align-items-center">
             <div className="col-lg-6" data-reveal>
               <div className="home-collage">
-                <img className="home-collage-main" src="/images/a-place-for-us.jpg" alt="Friends chatting and laughing together around a table" />
-                <img className="home-collage-small" src="/images/get-involved-team.jpg" alt="The TBIC team smiling at their stand at an expo" />
+                <img className="home-collage-main" src={assetUrl('/images/a-place-for-us.jpg')} alt="Friends chatting and laughing together around a table" />
+                <img className="home-collage-small" src={assetUrl('/images/get-involved-team.jpg')} alt="The TBIC team smiling at their stand at an expo" />
                 <div className="home-collage-badge">
                   <strong>2021</strong>
                   <span>Founded by Angela Kalantzis</span>
@@ -213,7 +214,7 @@ export default function HomePage() {
             {PROGRAMS.map((p, i) => (
               <div className="col-md-6 col-lg-4" key={p.title} data-reveal style={{ transitionDelay: `${i * 90}ms` }}>
                 <Link to={p.to} className="home-program card-hover">
-                  <img src={p.image} alt="" loading="lazy" />
+                  <img src={assetUrl(p.image)} alt="" loading="lazy" />
                   <span className="home-program-tag">{p.tag}</span>
                   <span className="home-program-body">
                     <span className="home-program-title">{p.title}</span>
@@ -244,7 +245,7 @@ export default function HomePage() {
               <div className="col-md-6 col-lg-4" key={e.id} data-reveal style={{ transitionDelay: `${i * 90}ms` }}>
                 <article className="card h-100 card-hover home-event">
                   <div className="home-event-img">
-                    <img src={e.image} alt="" loading="lazy" />
+                    <img src={assetUrl(e.image)} alt="" loading="lazy" />
                   </div>
                   <div className="card-body p-4 d-flex gap-3">
                     <span className="home-event-date" aria-hidden="true">
@@ -278,7 +279,7 @@ export default function HomePage() {
           <div className="row g-4">
             <div className="col-lg-6" data-reveal>
               <div className="home-cta-card">
-                <img src="/images/picnic-day.jpg" alt="" loading="lazy" />
+                <img src={assetUrl('/images/picnic-day.jpg')} alt="" loading="lazy" />
                 <div className="home-cta-body">
                   <span className="eyebrow eyebrow-dark">Donate</span>
                   <h2>Every gift helps someone feel less alone</h2>
@@ -291,7 +292,7 @@ export default function HomePage() {
             </div>
             <div className="col-lg-6" data-reveal style={{ transitionDelay: '90ms' }}>
               <div className="home-cta-card home-cta-card-navy">
-                <img src="/images/grouped-hands.jpg" alt="" loading="lazy" />
+                <img src={assetUrl('/images/grouped-hands.jpg')} alt="" loading="lazy" />
                 <div className="home-cta-body">
                   <span className="eyebrow eyebrow-dark">Volunteer</span>
                   <h2>Lend a hand, share a smile</h2>
@@ -322,7 +323,7 @@ export default function HomePage() {
             <div className="row g-4">
               <div className="col-lg-7" data-reveal>
                 <article className="home-news-lead card-hover">
-                  <img src={lead.image} alt="" loading="lazy" />
+                  <img src={assetUrl(lead.image)} alt="" loading="lazy" />
                   <div className="home-news-lead-body">
                     <span className="home-news-meta">
                       {lead.category} · {formatDate(lead.date)}
@@ -339,7 +340,7 @@ export default function HomePage() {
               <div className="col-lg-5 d-grid gap-4">
                 {rest.map((n, i) => (
                   <article className="home-news-item card-hover" key={n.id} data-reveal style={{ transitionDelay: `${(i + 1) * 90}ms` }}>
-                    <img src={n.image} alt="" loading="lazy" />
+                    <img src={assetUrl(n.image)} alt="" loading="lazy" />
                     <div>
                       <span className="home-news-meta home-news-meta-dark">
                         {n.category} · {formatDate(n.date)}
@@ -366,13 +367,13 @@ export default function HomePage() {
       <section className="home-trust" aria-label="Recognition">
         <div className="container">
           <div className="home-trust-inner">
-            <img src="/images/award-7news.png" alt="2026 7NEWS Community Achievement Awards semi-finalist" />
+            <img src={assetUrl('/images/award-7news.png')} alt="2026 7NEWS Community Achievement Awards semi-finalist" />
             <p className="mb-0">
               <strong>Proud 2026 semi-finalist</strong> in the 7NEWS Community Achievement Awards — thank you to every
               member, volunteer and supporter.
             </p>
             <span className="home-trust-charity">
-              <img src="/images/registered-charity.svg" alt="ACNC Registered Charity" />
+              <img src={assetUrl('/images/registered-charity.svg')} alt="ACNC Registered Charity" />
             </span>
           </div>
         </div>

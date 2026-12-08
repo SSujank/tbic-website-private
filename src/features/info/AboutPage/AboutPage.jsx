@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useState } from 'react';
 import { useTitle } from '@/components/ui';
+import { assetUrl } from '@/lib/assetUrl';
 import PageHero from '@/components/PageHero/PageHero';
 import PageSidebar from '@/components/PageSidebar/PageSidebar';
 import './AboutPage.css';
@@ -54,11 +55,15 @@ export default function AboutPage() {
             </p>
 
             <figure className="about-gallery">
-              <img className="img-rounded about-gallery-main" src={GALLERY[photo].src} alt={GALLERY[photo].alt} />
+              <img
+                className="img-rounded about-gallery-main"
+                src={assetUrl(GALLERY[photo].src)}
+                alt={GALLERY[photo].alt}
+              />
               <div className="about-gallery-thumbs" role="group" aria-label="Choose a photo">
                 {GALLERY.map((g, i) => (
                   <button key={g.src} type="button" aria-pressed={i === photo} onClick={() => setPhoto(i)}>
-                    <img src={g.src} alt="" />
+                    <img src={assetUrl(g.src)} alt="" />
                     <span className="visually-hidden">Show photo {i + 1}: {g.alt}</span>
                   </button>
                 ))}

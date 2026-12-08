@@ -1,6 +1,7 @@
 // One event in the prototype's list style: date, title, time/place, places filled, action.
 import { Link } from 'react-router-dom';
 import { formatDate, formatTimeRange, isPast } from '@/lib/format';
+import { assetUrl } from '@/lib/assetUrl';
 import { StatusBadge } from '@/components/ui';
 import './EventRow.css';
 
@@ -16,7 +17,7 @@ export default function EventRow({ event, myStatus, onRegister, active }) {
   return (
     <article className={`card card-hover ${active ? 'border-secondary border-2' : ''}`}>
       <div className="card-body d-flex flex-wrap flex-md-nowrap align-items-center gap-3 gap-md-4 p-3 p-md-4">
-        {event.image && <img className="event-row-img" src={event.image} alt="" loading="lazy" />}
+        {event.image && <img className="event-row-img" src={assetUrl(event.image)} alt="" loading="lazy" />}
         <div className="event-row-date">
           <div className="text-muted text-uppercase small fw-semibold">
             {formatDate(event.date, { month: 'short' })}

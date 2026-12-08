@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTitle } from '@/components/ui';
+import { assetUrl } from '@/lib/assetUrl';
 import PageHero from '@/components/PageHero/PageHero';
 import PageSidebar from '@/components/PageSidebar/PageSidebar';
 import './WhatIsBrainInjuryPage.css';
@@ -69,7 +70,7 @@ export default function WhatIsBrainInjuryPage() {
               <div className="col-sm-6">
                 <img
                   className="img-rounded"
-                  src="/images/fast-stroke-signs.jpg"
+                  src={assetUrl('/images/fast-stroke-signs.jpg')}
                   alt="Learn the F.A.S.T. signs of stroke: Face drooped? Arms can't be raised? Speech slurred or confused? Time is critical — call 000."
                 />
               </div>

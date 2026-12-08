@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { resetMockDb } from '@/lib/mockDb';
+import { assetUrl } from '@/lib/assetUrl';
 import Icon from '@/components/Icon/Icon';
 import Logo from '@/components/Logo/Logo';
 import './SiteFooter.css';
@@ -18,7 +19,7 @@ export default function SiteFooter() {
     } catch {
       /* ignore */
     }
-    window.location.href = '/';
+    window.location.href = import.meta.env.BASE_URL;
   };
 
   return (
@@ -121,7 +122,12 @@ export default function SiteFooter() {
               Aboriginal and Torres Strait Islander peoples' continuing connection to Country.
             </p>
             <div className="site-footer-charity">
-              <img src="/images/registered-charity.svg" alt="ACNC Registered Charity" width="72" height="72" />
+              <img
+                src={assetUrl('/images/registered-charity.svg')}
+                alt="ACNC Registered Charity"
+                width="72"
+                height="72"
+              />
               <p className="small mb-0">
                 Registered charity with the Australian Charities and Not-for-profits Commission. Donations over
                 $2 are tax deductible.

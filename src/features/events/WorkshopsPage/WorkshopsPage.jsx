@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { eventsService } from '@/features/events/eventsService';
 import { useAsync } from '@/lib/useAsync';
 import { formatLongDate, formatTimeRange, isPast } from '@/lib/format';
+import { assetUrl } from '@/lib/assetUrl';
 import { useTitle } from '@/components/ui';
 import PageHero from '@/components/PageHero/PageHero';
 import PageSidebar from '@/components/PageSidebar/PageSidebar';
@@ -37,7 +38,11 @@ export default function WorkshopsPage() {
 
             <div className="row g-4 align-items-center not-prose my-2">
               <div className="col-sm-5">
-                <img className="img-rounded" src="/images/training-flyer.jpg" alt="Brain Injury Training for Healthcare Professionals flyer" />
+                <img
+                  className="img-rounded"
+                  src={assetUrl('/images/training-flyer.jpg')}
+                  alt="Brain Injury Training for Healthcare Professionals flyer"
+                />
               </div>
               <div className="col-sm-7">
                 <h3 className="h4">Who it's for</h3>

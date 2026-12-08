@@ -1,6 +1,7 @@
 // Page banner in the style of TBIC's current website:
 // breadcrumb + big teal heading on the left, a dome-shaped photo on the right.
 import { Link } from 'react-router-dom';
+import { assetUrl } from '@/lib/assetUrl';
 import './PageHero.css';
 
 export default function PageHero({ title, lead, image, imageAlt = '', crumbs = [], children, eyebrow }) {
@@ -28,8 +29,8 @@ export default function PageHero({ title, lead, image, imageAlt = '', crumbs = [
           {image && (
             <div className="col-lg-6">
               <div className="page-hero-media">
-                <img className="img-dome page-hero-img" src={image} alt={imageAlt} />
-                <img className="page-hero-mark" src="/images/brain-mark.png" alt="" aria-hidden="true" />
+                <img className="img-dome page-hero-img" src={assetUrl(image)} alt={imageAlt} />
+                <img className="page-hero-mark" src={assetUrl('/images/brain-mark.png')} alt="" aria-hidden="true" />
               </div>
             </div>
           )}
