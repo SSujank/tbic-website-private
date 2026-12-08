@@ -2,14 +2,25 @@
 
 /* Pill label above headings */
 .eyebrow {
-  display: inline-block;
-  background: var(--tbic-sand);
-  color: var(--tbic-green);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--tbic-aqua);
+  color: var(--tbic-heading);
   font-weight: 700;
-  font-size: 0.85rem;
-  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.4rem 0.9rem;
   border-radius: 50rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+.eyebrow::before {
+  content: '';
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
 }
 .eyebrow-dark {
   background: rgba(255, 255, 255, 0.14);
@@ -18,7 +29,7 @@
 
 /* Dark green page banner */
 .hero {
-  background: linear-gradient(120deg, var(--tbic-deep) 0%, #1a6457 100%);
+  background: var(--tbic-gradient);
   color: #fff;
   position: relative;
   overflow: hidden;
@@ -43,7 +54,7 @@
 
 /* Dark green box with white text */
 .panel-dark {
-  background: linear-gradient(135deg, var(--tbic-deep), #19584d);
+  background: var(--tbic-gradient);
   color: #fff;
   border-radius: var(--tbic-radius-lg);
 }
@@ -93,7 +104,7 @@
   content: '✓';
   position: absolute;
   left: 0;
-  color: var(--tbic-gold);
+  color: var(--tbic-teal-bright);
   font-weight: 800;
 }
 
@@ -129,7 +140,7 @@
   height: 8px;
   margin-top: 0.5rem;
   border-radius: 50%;
-  background: var(--tbic-gold);
+  background: var(--tbic-teal-bright);
   flex-shrink: 0;
 }
 
@@ -186,4 +197,117 @@
 .article-body h2 {
   font-size: 1.4rem;
   margin-top: 1.75rem;
+}
+
+/* ---------- Photos ---------- */
+/* Big rounded corners, like the photos on the TBIC site */
+.img-rounded {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border-radius: var(--tbic-radius-lg);
+}
+/* Dome / half-circle top, the TBIC site's signature photo shape */
+.img-dome {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 50% 50% 0 0 / 70% 70% 0 0;
+}
+
+/* Soft aqua section background */
+.section-aqua {
+  background: var(--tbic-aqua);
+}
+
+/* Solid teal feature card with white text (Donate / Volunteer) */
+.card-teal {
+  background: var(--tbic-teal);
+  color: #fff;
+  border: 0;
+  border-radius: var(--tbic-radius-lg);
+}
+.card-teal h2,
+.card-teal h3 {
+  color: #fff;
+}
+.card-navy {
+  background: var(--tbic-gradient);
+  color: #fff;
+  border: 0;
+  border-radius: var(--tbic-radius-lg);
+}
+.card-navy h2,
+.card-navy h3 {
+  color: #fff;
+}
+
+/* Gradient text for big headings */
+.text-gradient {
+  background: var(--tbic-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Category pill on top of a photo */
+.photo-tag {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  background: #fff;
+  color: var(--tbic-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 0.5rem;
+}
+.card-photo {
+  position: relative;
+}
+.card-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--tbic-radius-lg) var(--tbic-radius-lg) 0 0;
+}
+
+/* ---------- Section headings ---------- */
+.section {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+}
+.section-head {
+  max-width: 44rem;
+  margin-bottom: 3rem;
+}
+.section-head.text-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+.section-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: var(--tbic-ink);
+}
+.section-title em {
+  font-style: normal;
+  color: var(--tbic-heading);
+}
+.section-lead {
+  font-size: 1.2rem;
+  color: var(--tbic-muted);
+}
+.section-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 2.5rem;
+}
+.section-head-row .section-head {
+  margin-bottom: 0;
 }
