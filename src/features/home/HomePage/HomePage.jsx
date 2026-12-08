@@ -82,8 +82,7 @@ export default function HomePage() {
                 Welcome to our <span>Brain Injury</span> Community
               </h1>
               <p className="home-hero-lead">
-                We Reach, Connect and Support people with a brain injury, their family, friends, support systems
-                and service providers — because nobody should face a hidden disability alone.
+                We help people with brain injury, families and carers find community, practical support and resources.
               </p>
               <div className="d-flex flex-wrap gap-3">
                 <Link to={isLoggedIn ? '/dashboard' : '/register'} className="btn btn-light-pill btn-lg btn-arrow">

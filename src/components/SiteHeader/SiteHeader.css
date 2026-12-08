@@ -97,6 +97,21 @@
     height: 2.6rem;
   }
 }
+@media (max-width: 575.98px) {
+  .site-topbar {
+    padding: 0.2rem 0;
+  }
+  .site-topbar-inner {
+    gap: 0.35rem;
+  }
+  .site-topbar-tag {
+    font-size: 0.78rem;
+  }
+  .site-header-inner {
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+  }
+}
 
 /* Desktop menu: pill highlight */
 .site-nav {
